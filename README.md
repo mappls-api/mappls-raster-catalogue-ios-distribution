@@ -14,25 +14,46 @@
 
 ## [Installation](#Installation)
 
-To add a package dependency to your Xcode project, select File > Swift Packages > Add Package Dependency and enter its repository URL. See [Adding Package Dependencies to Your App](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app).
+This plugin is distributed through Swift Package Manager (SPM). It is available with the name `MapplsRasterCatalogue`.
+
+### [Using Swift Package Manager](#Using-Swift-Package-Manager)
+
+You can add `MapplsRasterCatalogue` to your project through Xcode:
+
+1. In Xcode, open your project and navigate to **File ▸ Add Package Dependencies…**
+2. Enter the repository URL `https://github.com/mappls-api/mappls-raster-catalogue-ios-distribution.git` in the search field.
+3. Choose the dependency rule (recommended: **Up to Next Major Version** starting from `1.0.2`).
+4. Select the `MapplsRasterCatalogue` product and add it to your target.
+
+Alternatively, if you maintain a `Package.swift` manifest, add the package to your `dependencies`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/mappls-api/mappls-raster-catalogue-ios-distribution.git", .upToNextMajor(from: "1.0.2"))
+]
+```
+
+The Mappls dependencies (`MapplsAPICore`, `MapplsAPIKit`, and `MapplsMap`) are resolved automatically by SPM.
 
 ### [Version History](#Version-History)
 
 | Version | Dated | Description | 
 | :---- | :---- | :---- |
-| `2.0.0`| 10 Jun 2025 | - Updated minimum iOS deployment target to 13.0 <br> - Authentication and authorization mechanisms have been revised. |
-| --- | --- | --- |
+| `1.0.2` | 16 December 2026 | Updated Mappls dependency versions and removed CocoaPods distribution. |
+| `1.0.1` | 09 October 2026 | Added support for Mappls Authorization 2.0, SPM support, and dependency updates. |
 | `0.1.0` | 20 June 2022 | Initial version release. |
 
 #### [Dependencies](#Dependencies)
 
-This library depends upon several Mappls's own libraries. All dependent libraries will be automatically installed using CocoaPods.
+This library depends upon several of Mappls's own libraries. When installed via Swift Package Manager, all dependent libraries are resolved and installed automatically.
 
-Below are list of dependencies which are required to run this SDK:
+Below is the list of dependencies which are required to run this SDK, along with their versions and repository URLs:
 
-- [MapplsAPICore](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsAPICore.md)
-- [MapplsAPIKit](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsAPIKit.md)
-- [MapplsMaps](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsMap.md)
+| Dependency | Version | Repository URL |
+| :---- | :---- | :---- |
+| `MapplsAPICore` | `2.1.6` | [mappls-api-core-ios-distribution](https://github.com/mappls-api/mappls-api-core-ios-distribution.git) |
+| `MapplsAPIKit` | `3.0.10` | [mappls-api-kit-ios-distribution](https://github.com/mappls-api/mappls-api-kit-ios-distribution.git) |
+| `MapplsMap` | `7.0.1` | [mappls-map-ios-distribution](https://github.com/mappls-api/mappls-map-ios-distribution.git) |
 
 ## [Authorization](#Authorization)
 
