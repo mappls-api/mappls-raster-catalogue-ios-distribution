@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapplsRasterCatalogue",
-            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-raster-catalogue/MapplsRasterCatalogue.xcframework-1.0.1.zip",
-            checksum: "8716e5df24def6ef7b46f0c2c91f54d6b41941c99f27e2078fd7dc1043b88ff3"
+            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-raster-catalogue/MapplsRasterCatalogue.xcframework-1.0.2.zip",
+            checksum: "47622e2a588fc16add553340470f55a2f7c184da0e623c2a567e37bb2e7ba466"
         )
     ]
 )
